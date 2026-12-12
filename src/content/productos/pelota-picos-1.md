@@ -1,22 +1,16 @@
 ---
-title: Pelota Picos(1)
-categoria: pelotas
-precio: 1000
+title: Pelota Picos multifunción x 6 unidades
+categoria: accesorios
+precio: 11937
 destacado: false
 stock: disponible
 imagen: /images/pelotas3/picos-1.webp
 galeria:
   - /images/pelotas3/picos-1.webp
-descripcion: Pelota deportiva de calidad.
+descripcion: Pico multifunción
 ---
 ## Descripción completa
-**Pelota Picos(1)** de alta calidad, ideal para entrenar y jugar.
-- Acabado profesional
-- Garantía por escrito
-- Consulte stock y variedad
-### Uso recomendado
-Perfecto para entrenamiento y práctica deportiva. Fácil de usar y mantener.
-### Contenido de la caja
-- 1 x Pelota
-- Manual de uso y cuidados
-- Accesorios incluidos
+
+Picos multifunción: sirve para inflar pelotas, moto y bicicleta. 
+
+pack x 6 unidades
