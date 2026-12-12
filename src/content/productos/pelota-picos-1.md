@@ -1,6 +1,6 @@
 ---
 title: Pelota Picos multifunción x 6 unidades
-categoria: accesorios
+categoria: accesorios-1
 precio: 11937
 destacado: false
 stock: disponible
