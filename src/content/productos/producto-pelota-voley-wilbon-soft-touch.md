@@ -8,7 +8,7 @@ stock: disponible
 imagen: "/images/pelotas5/pelota-voley-wilbon-soft-touch.webp"
 galeria:
   - "/images/pelotas5/pelota-voley-wilbon-soft-touch.webp"
-descripcion: "Pelota de vóley diseñada para brindar una experiencia de juego cómoda y un excelente contacto con el balón. Su tecnología Soft Touch proporciona un tacto suave, favoreciendo el control y la comodidad durante los golpes. Presenta un diseño de paneles en colores azul, amarillo y blanco, con una construcción pensada para el uso deportivo. Cuenta con medidas y peso oficiales, ofreciendo características adecuadas para la práctica del vóley."
+descripcion: "Pelota de vóley diseñada para brindar una experiencia de juego cómoda y un excelente contacto con el balón. Su tecnología Soft Touch proporciona un tacto suave, favoreciendo el…"
 ---
 ## Descripción completa
 

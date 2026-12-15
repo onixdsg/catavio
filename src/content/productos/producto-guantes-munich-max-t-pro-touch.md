@@ -8,7 +8,7 @@ stock: disponible
 imagen: "/images/pelotas5/guantes-munich-max-t-pro-touch.webp"
 galeria:
   - "/images/pelotas5/guantes-munich-max-t-pro-touch.webp"
-descripcion: "Los Munich Max T Pro Touch están diseñados para arqueros que buscan comodidad, buen ajuste y protección durante sus entrenamientos y partidos. Presentan un diseño moderno en azul y negro, con una estructura que combina sectores textiles flexibles y paneles reforzados en el dorso, favoreciendo la comodidad y la protección de la mano durante el juego. Su confección incorpora superficies texturizadas en los dedos y una muñequera amplia con sistema de ajuste, que proporciona una sujeción firme y contribuye a mantener el guante estable durante cada movimiento."
+descripcion: "Los Munich Max T Pro Touch están diseñados para arqueros que buscan comodidad, buen ajuste y protección durante sus entrenamientos y partidos. Presentan un diseño moderno en azul y…"
 ---
 ## Descripción completa
 

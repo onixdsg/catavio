@@ -8,7 +8,7 @@ stock: disponible
 imagen: "/images/pelotas5/pelota-futbol-importada-estrella.webp"
 galeria:
   - "/images/pelotas5/pelota-futbol-importada-estrella.webp"
-descripcion: "Pelota de fútbol importada con diseño gráfico geométrico y diseño de estrellas en colores de Boca y River. Con un peso de 450 gramos, ofrece una alternativa para quienes buscan una pelota de fútbol para entrenamientos, partidos recreativos y actividades deportivas."
+descripcion: "Pelota de fútbol importada con diseño gráfico geométrico y diseño de estrellas en colores de Boca y River. Con un peso de 450 gramos, ofrece una alternativa para quienes buscan una…"
 ---
 ## Descripción completa
 

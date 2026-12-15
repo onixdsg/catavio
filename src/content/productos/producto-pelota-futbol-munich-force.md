@@ -8,7 +8,7 @@ stock: disponible
 imagen: "/images/pelotas5/pelota-futbol-munich-force.webp"
 galeria:
   - "/images/pelotas5/pelota-futbol-munich-force.webp"
-descripcion: "La Munich Force V1 es una pelota diseñada para ofrecer un excelente equilibrio entre durabilidad, control y rendimiento. Su construcción de calidad la convierte en una gran alternativa para entrenamientos exigentes y partidos recreativos. Cuenta con una cubierta laminada y una estructura de 32 paneles cosidos a mano, que proporcionan resistencia y favorecen un contacto consistente con el balón. Incorpora una cámara de butilo, que contribuye a mantener la presión de aire y conservar la forma de la pelota durante el uso. Su diseño está pensado para ofrecer un rebote uniforme y un buen comportamiento durante el juego, tanto en pases como en controles y remates."
+descripcion: "La Munich Force V1 es una pelota diseñada para ofrecer un excelente equilibrio entre durabilidad, control y rendimiento. Su construcción de calidad la convierte en una gran…"
 ---
 ## Descripción completa
 

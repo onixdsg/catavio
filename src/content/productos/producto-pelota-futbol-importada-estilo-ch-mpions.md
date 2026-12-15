@@ -8,7 +8,7 @@ stock: disponible
 imagen: "/images/pelotas5/pelota-futbol-importada-estilo-ch-mpions.webp"
 galeria:
   - "/images/pelotas5/pelota-futbol-importada-estilo-ch-mpions.webp"
-descripcion: "Pelota de fútbol importada con diseño inspirado en las pelotas de la UEFA Champions League. Presenta una estética moderna y llamativa, con combinación de colores azul, rosa y blanco, destacándose por sus gráficos geométricos y diseño de estrellas. Con un peso de 450 gramos, ofrece una alternativa para quienes buscan una pelota de fútbol para entrenamientos, partidos recreativos y actividades deportivas."
+descripcion: "Pelota de fútbol importada con diseño inspirado en las pelotas de la UEFA Champions League. Presenta una estética moderna y llamativa, con combinación de colores azul, rosa y…"
 ---
 ## Descripción completa
 
