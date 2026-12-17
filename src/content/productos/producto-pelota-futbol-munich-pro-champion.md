@@ -1,14 +1,16 @@
 ---
 title: "Pelota Futbol Munich Pro Champion "
-categoria: "accesorios"
-subcategoria: "General"
-precio: 0
-destacado: false
+categoria: accesorios
+subcategoria: General
+precio: 33000
+destacado: true
 stock: disponible
-imagen: "/images/pelotas5/pelota-futbol-munich-pro-champion.webp"
+imagen: /images/pelotas5/pelota-futbol-munich-pro-champion.webp
 galeria:
-  - "/images/pelotas5/pelota-futbol-munich-pro-champion.webp"
-descripcion: "La Munich Pro Champion está diseñada para jugadores que buscan un excelente rendimiento en entrenamientos exigentes y competencias. Su construcción combina materiales resistentes y…"
+  - /images/pelotas5/pelota-futbol-munich-pro-champion.webp
+descripcion: La Munich Pro Champion está diseñada para jugadores que buscan un
+  excelente rendimiento en entrenamientos exigentes y competencias. Su
+  construcción combina materiales resistentes y…
 ---
 ## Descripción completa
 
