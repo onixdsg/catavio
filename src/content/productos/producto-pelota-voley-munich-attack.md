@@ -1,14 +1,16 @@
 ---
-title: "Pelota Voley Munich Attack"
-categoria: "accesorios"
-subcategoria: "General"
-precio: 0
-destacado: false
+title: Pelota Voley Munich Attack
+categoria: accesorios
+subcategoria: General
+precio: 24000
+destacado: true
 stock: disponible
-imagen: "/images/pelotas5/pelota-voley-munich-attack.webp"
+imagen: /images/pelotas5/pelota-voley-munich-attack.webp
 galeria:
-  - "/images/pelotas5/pelota-voley-munich-attack.webp"
-descripcion: "La pelota de vóley Munich Attack está diseñada para acompañarte en entrenamientos y partidos, ofreciendo un buen equilibrio entre resistencia, control y comodidad de juego. Su…"
+  - /images/pelotas5/pelota-voley-munich-attack.webp
+descripcion: La pelota de vóley Munich Attack está diseñada para acompañarte en
+  entrenamientos y partidos, ofreciendo un buen equilibrio entre resistencia,
+  control y comodidad de juego. Su…
 ---
 ## Descripción completa
 
