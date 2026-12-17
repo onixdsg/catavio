@@ -1,14 +1,16 @@
 ---
-title: "Guantes Munich Busan"
-categoria: "accesorios"
-subcategoria: "General"
-precio: 0
-destacado: false
+title: Guantes Munich Busan
+categoria: accesorios
+subcategoria: General
+precio: 48900
+destacado: true
 stock: disponible
-imagen: "/images/pelotas5/guantes-munich-busan.webp"
+imagen: /images/pelotas5/guantes-munich-busan.webp
 galeria:
-  - "/images/pelotas5/guantes-munich-busan.webp"
-descripcion: "Los Munich Busan están diseñados para arqueros que buscan un excelente equilibrio entre agarre, comodidad, flexibilidad y estabilidad. Incorporan materiales de calidad y…"
+  - /images/pelotas5/guantes-munich-busan.webp
+descripcion: Los Munich Busan están diseñados para arqueros que buscan un
+  excelente equilibrio entre agarre, comodidad, flexibilidad y estabilidad.
+  Incorporan materiales de calidad y…
 ---
 ## Descripción completa
 
