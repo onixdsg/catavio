@@ -1,14 +1,16 @@
 ---
-title: "Pelota Voley Wilbon Soft Touch"
-categoria: "accesorios"
-subcategoria: "General"
-precio: 0
-destacado: false
+title: Pelota Voley Wilbon Soft Touch
+categoria: accesorios
+subcategoria: General
+precio: 11000
+destacado: true
 stock: disponible
-imagen: "/images/pelotas5/pelota-voley-wilbon-soft-touch.webp"
+imagen: /images/pelotas5/pelota-voley-wilbon-soft-touch.webp
 galeria:
-  - "/images/pelotas5/pelota-voley-wilbon-soft-touch.webp"
-descripcion: "Pelota de vóley diseñada para brindar una experiencia de juego cómoda y un excelente contacto con el balón. Su tecnología Soft Touch proporciona un tacto suave, favoreciendo el…"
+  - /images/pelotas5/pelota-voley-wilbon-soft-touch.webp
+descripcion: Pelota de vóley diseñada para brindar una experiencia de juego
+  cómoda y un excelente contacto con el balón. Su tecnología Soft Touch
+  proporciona un tacto suave, favoreciendo el…
 ---
 ## Descripción completa
 
