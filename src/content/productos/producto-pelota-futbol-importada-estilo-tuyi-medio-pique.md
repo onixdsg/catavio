@@ -1,14 +1,16 @@
 ---
-title: "Pelota Futbol Importada  Estilo Tuyi Medio Pique"
-categoria: "accesorios"
-subcategoria: "General"
-precio: 0
-destacado: false
+title: Pelota Futbol Importada  Estilo Tuyi Medio Pique
+categoria: accesorios
+subcategoria: General
+precio: 33000
+destacado: true
 stock: disponible
-imagen: "/images/pelotas5/pelota-futbol-importada-estilo-tuyi-medio-pique.webp"
+imagen: /images/pelotas5/pelota-futbol-importada-estilo-tuyi-medio-pique.webp
 galeria:
-  - "/images/pelotas5/pelota-futbol-importada-estilo-tuyi-medio-pique.webp"
-descripcion: "La Pelota de Fútbol estilo Tuyi Importada es una excelente opción para quienes buscan una pelota resistente, con buen control y un rendimiento equilibrado dentro del campo de…"
+  - /images/pelotas5/pelota-futbol-importada-estilo-tuyi-medio-pique.webp
+descripcion: La Pelota de Fútbol estilo Tuyi Importada es una excelente opción
+  para quienes buscan una pelota resistente, con buen control y un rendimiento
+  equilibrado dentro del campo de…
 ---
 ## Descripción completa
 
