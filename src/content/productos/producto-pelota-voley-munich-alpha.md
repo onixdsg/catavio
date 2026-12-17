@@ -1,14 +1,16 @@
 ---
-title: "Pelota Voley Munich Alpha"
-categoria: "accesorios"
-subcategoria: "General"
-precio: 0
-destacado: false
+title: Pelota Voley Munich Alpha
+categoria: accesorios
+subcategoria: General
+precio: 11500
+destacado: true
 stock: disponible
-imagen: "/images/pelotas5/pelota-voley-munich-alpha.webp"
+imagen: /images/pelotas5/pelota-voley-munich-alpha.webp
 galeria:
-  - "/images/pelotas5/pelota-voley-munich-alpha.webp"
-descripcion: "La Munich Alpha N.º 5 es una pelota de vóley diseñada para entrenamientos y partidos recreativos. Combina una construcción resistente con materiales que favorecen el control y un…"
+  - /images/pelotas5/pelota-voley-munich-alpha.webp
+descripcion: La Munich Alpha N.º 5 es una pelota de vóley diseñada para
+  entrenamientos y partidos recreativos. Combina una construcción resistente con
+  materiales que favorecen el control y un…
 ---
 ## Descripción completa
 
