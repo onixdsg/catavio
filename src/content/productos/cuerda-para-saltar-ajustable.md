@@ -3,7 +3,7 @@ title: Pelota de futbol PVC varias serigrafias
 categoria: accesorios
 subcategoria: Pelotas de PVC
 precio: 24990
-destacado: false
+destacado: true
 stock: disponible
 imagen: /uploads/pvc-tipo-nassau-sin-logo-1-.jpg
 galeria:
