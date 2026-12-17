@@ -1,14 +1,17 @@
 ---
-title: "Pelota Futbol Importada Estrella"
-categoria: "accesorios"
-subcategoria: "General"
-precio: 0
-destacado: false
+title: Pelota Futbol Importada Estrella
+categoria: accesorios
+subcategoria: General
+precio: 13500
+destacado: true
 stock: disponible
-imagen: "/images/pelotas5/pelota-futbol-importada-estrella.webp"
+imagen: /images/pelotas5/pelota-futbol-importada-estrella.webp
 galeria:
-  - "/images/pelotas5/pelota-futbol-importada-estrella.webp"
-descripcion: "Pelota de fútbol importada con diseño gráfico geométrico y diseño de estrellas en colores de Boca y River. Con un peso de 450 gramos, ofrece una alternativa para quienes buscan una…"
+  - /images/pelotas5/pelota-futbol-importada-estrella.webp
+  - /uploads/pelota-futbol-importada-estrella-3.jpg
+descripcion: Pelota de fútbol importada con diseño gráfico geométrico y diseño
+  de estrellas en colores de Boca y River. Con un peso de 450 gramos, ofrece una
+  alternativa para quienes buscan una…
 ---
 ## Descripción completa
 
