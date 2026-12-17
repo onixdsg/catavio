@@ -1,14 +1,16 @@
 ---
-title: "Pelota Futbol Munich Storm"
-categoria: "accesorios"
-subcategoria: "General"
-precio: 0
-destacado: false
+title: Pelota Futbol Munich Storm
+categoria: accesorios
+subcategoria: General
+precio: 29000
+destacado: true
 stock: disponible
-imagen: "/images/pelotas5/pelota-futbol-munich-storm.webp"
+imagen: /images/pelotas5/pelota-futbol-munich-storm.webp
 galeria:
-  - "/images/pelotas5/pelota-futbol-munich-storm.webp"
-descripcion: "La Munich Storm X es una pelota de futsal diseñada para jugadores que buscan rendimiento, resistencia y precisión en cada jugada. Fabricada con cubierta de PU laminado, ofrece una…"
+  - /images/pelotas5/pelota-futbol-munich-storm.webp
+descripcion: La Munich Storm X es una pelota de futsal diseñada para jugadores
+  que buscan rendimiento, resistencia y precisión en cada jugada. Fabricada con
+  cubierta de PU laminado, ofrece una…
 ---
 ## Descripción completa
 
