@@ -1,14 +1,16 @@
 ---
 title: "Pelota Futbol Munich Force  "
-categoria: "accesorios"
-subcategoria: "General"
-precio: 0
-destacado: false
+categoria: accesorios
+subcategoria: General
+precio: 29000
+destacado: true
 stock: disponible
-imagen: "/images/pelotas5/pelota-futbol-munich-force.webp"
+imagen: /images/pelotas5/pelota-futbol-munich-force.webp
 galeria:
-  - "/images/pelotas5/pelota-futbol-munich-force.webp"
-descripcion: "La Munich Force V1 es una pelota diseñada para ofrecer un excelente equilibrio entre durabilidad, control y rendimiento. Su construcción de calidad la convierte en una gran…"
+  - /images/pelotas5/pelota-futbol-munich-force.webp
+descripcion: La Munich Force V1 es una pelota diseñada para ofrecer un excelente
+  equilibrio entre durabilidad, control y rendimiento. Su construcción de
+  calidad la convierte en una gran…
 ---
 ## Descripción completa
 
