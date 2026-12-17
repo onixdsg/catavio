@@ -3,12 +3,12 @@ title: Pelota de futbol termosellada P.U. Texturado
 categoria: accesorios
 subcategoria: Pelotas termoselladas
 precio: 36000
-destacado: false
+destacado: true
 stock: disponible
 imagen: /uploads/kicker-naranja-1-.jpg
 galeria:
   - /uploads/kicker-azul.jpg
-descripcion: >+
+descripcion: >
   Pelota de fútbol de excelente calidad, fabricada en PU (poliuretano) con
   superficie texturada y tecnología termosellada, ideal para la práctica de
   fútbol 11.
