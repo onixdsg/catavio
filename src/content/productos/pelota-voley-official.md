@@ -2,7 +2,7 @@
 title: Pelota Voley supersoft
 categoria: pelotas-de-voley
 precio: 23000
-destacado: false
+destacado: true
 stock: disponible
 imagen: /uploads/voley-supersoft-sin-logo-.jpg
 galeria:
